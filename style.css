@@ -1,0 +1,175 @@
+
+/* General Page Styling */
+body {
+    background-color: #f2f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: #263b55;
+    font-size: 32px;
+}
+
+/* Navigation - Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263b55;
+    font-weight: bold;
+}
+
+/* Main Container */
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 30px;
+    margin: 30px auto;
+}
+
+/* Sections */
+.container section {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Section Headings */
+h2 {
+    color: #263b55;
+}
+
+/* To-Do Input and Button */
+.task-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.task-controls input {
+    width: 250px;
+    max-width: 65%;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+    background-color: #263b55;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Task List */
+ul {
+    list-style-type: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+li {
+    background-color: #f2f4f8;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow-wrap: anywhere;
+}
+
+/* Remove Button */
+li button {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    margin-left: 15px;
+}
+
+/* Contact Form */
+#contactForm {
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Form Message */
+#formMessage {
+    color: green;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .container section {
+        max-width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .task-controls {
+        flex-direction: column;
+    }
+
+    .task-controls input {
+        width: 100%;
+        max-width: 100%;
+    }
+}
